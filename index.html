@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CQUSA Capabilities Statement</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,400;0,500;0,600;0,700;0,800&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Asap', Arial, sans-serif; color: #333333; background: #ffffff; }
+
+  .page {
+    width: 816px;
+    height: 1056px;
+    background: #ffffff;
+    position: relative;
+    padding: 40px 48px;
+    overflow: hidden;
+  }
+
+  .eyebrow { font-size: 10px; letter-spacing: 2px; font-weight: 700; color: #4f6147; text-transform: uppercase; }
+  .section-title { font-size: 13px; letter-spacing: 2px; font-weight: 700; color: #5a6b4f; text-transform: uppercase; }
+  .rule { border: none; border-top: 1px solid #c9d2bd; margin: 6px 0 14px; }
+  p { font-size: 13.5px; line-height: 1.5; color: #3c3c3c; }
+
+  .header { display: flex; justify-content: space-between; align-items: flex-start; }
+  .logo-wrap { display: flex; flex-direction: column; gap: 6px; }
+  .logo { display: flex; align-items: center; gap: 8px; }
+  .logo svg { width: 46px; height: 46px; }
+  .logo .wm { line-height: 1; }
+  .logo .wm .l1 { font-weight: 800; font-size: 22px; letter-spacing: 1px; color: #1f1f1f; }
+  .logo .wm .l2 { font-weight: 600; font-size: 10px; letter-spacing: 5px; color: #1f1f1f; }
+  .since { font-size: 11px; font-weight: 700; color: #3c3c3c; max-width: 230px; line-height: 1.35; }
+  .header-right { text-align: right; }
+  .header-right .dba { font-size: 10px; letter-spacing: 1.5px; font-weight: 700; color: #5a6b4f; text-transform: uppercase; }
+  .header-right h1 { font-size: 34px; font-weight: 800; color: #2c2c2c; margin: 4px 0 4px; }
+  .header-right .web { font-size: 11px; letter-spacing: 1px; font-weight: 700; color: #5a6b4f; }
+
+  .data-band { background: #cdd8c0; border-radius: 6px; margin: 22px 0 24px; padding: 14px 22px; display: flex; justify-content: space-between; }
+  .data-band .cell .lbl { font-size: 9.5px; letter-spacing: 1.5px; font-weight: 700; color: #6f7f5d; text-transform: uppercase; }
+  .data-band .cell .val { font-size: 14px; font-weight: 700; color: #2d3a26; margin-top: 4px; }
+
+  .body { display: flex; gap: 28px; }
+  .col-main { flex: 1 1 62%; }
+  .col-side { flex: 0 0 33%; display: flex; flex-direction: column; gap: 16px; }
+
+  .col-main p + p { margin-top: 12px; }
+  .block { margin-top: 22px; }
+
+  .comp-row { display: flex; gap: 16px; padding: 9px 0; }
+  .comp-row .term { flex: 0 0 40%; font-weight: 700; font-size: 13px; color: #2c2c2c; line-height: 1.3; }
+  .comp-row .desc { flex: 1; font-size: 12.5px; color: #4a4a4a; line-height: 1.35; }
+
+  .photos { display: flex; gap: 12px; margin-top: 22px; }
+  .photos .ph { flex: 1; height: 120px; background: #e7e7e3; border: 1px dashed #b9bcae; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #9a9d90; font-size: 11px; letter-spacing: 1px; }
+
+  .card { border: 1px solid #d3dcc8; border-radius: 8px; padding: 16px 16px; }
+  .card.poc { background: #e6ecdc; border-color: #d3dcc8; }
+  .card h3.section-title { margin-bottom: 8px; }
+  .poc .name { font-size: 16px; font-weight: 700; color: #2c2c2c; }
+  .poc .email { font-size: 12px; color: #4a4a4a; margin: 2px 0 12px; }
+  .poc .kv { display: flex; justify-content: space-between; font-size: 12.5px; padding: 3px 0; }
+  .poc .kv .k { font-weight: 700; color: #2c2c2c; }
+  .poc .kv .v { color: #4a4a4a; }
+  .cert ul { list-style: none; }
+  .cert li { position: relative; padding-left: 16px; font-size: 12.5px; font-weight: 700; color: #2c2c2c; line-height: 1.3; margin-bottom: 10px; }
+  .cert li::before { content: ""; position: absolute; left: 0; top: 5px; width: 6px; height: 6px; border-radius: 50%; background: #5a6b4f; }
+  .area p { font-size: 12.5px; color: #4a4a4a; line-height: 1.4; }
+
+  .pg-footer { position: absolute; left: 48px; right: 48px; bottom: 30px; display: flex; justify-content: space-between; border-top: 1px solid #d8ddce; padding-top: 10px; font-size: 10px; letter-spacing: 1px; color: #8a8f80; text-transform: uppercase; }
+
+  .diff-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 40px; margin-top: 4px; }
+  .diff-item { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; }
+  .diff-item .chk { flex: 0 0 18px; height: 18px; background: #cdd8c0; border-radius: 4px; display: flex; align-items: center; justify-content: center; }
+  .diff-item .chk svg { width: 11px; height: 11px; }
+  .diff-item .txt { font-size: 13px; font-weight: 700; color: #2c2c2c; line-height: 1.3; }
+
+  .perf-list { list-style: none; margin-top: 4px; }
+  .perf-list li { position: relative; padding-left: 18px; font-size: 13.5px; color: #3c3c3c; line-height: 1.45; margin-bottom: 9px; }
+  .perf-list li::before { content: ""; position: absolute; left: 0; top: 7px; width: 6px; height: 6px; border-radius: 50%; background: #6f7f5d; }
+  .perf-list li b { color: #2c2c2c; }
+
+  .tagline { text-align: center; font-size: 17px; font-weight: 800; color: #4f6147; margin: 22px 0 26px; }
+
+  .naics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; margin-top: 4px; }
+  .naics-row { display: flex; gap: 14px; padding: 11px 0; border-bottom: 1px solid #e4e7dc; }
+  .naics-row .code { flex: 0 0 56px; font-weight: 700; font-size: 13px; color: #2c2c2c; }
+  .naics-row .desc { font-size: 12.5px; color: #4a4a4a; line-height: 1.35; }
+  .naics-row .desc b { color: #2c2c2c; }
+
+  .cta-band { background: #b9c9a8; border-radius: 8px; padding: 20px 26px; display: flex; justify-content: space-between; align-items: center; margin-top: 30px; }
+  .cta-band .left .k { font-size: 10px; letter-spacing: 2px; font-weight: 700; color: #4f6147; text-transform: uppercase; }
+  .cta-band .left .v { font-size: 16px; font-weight: 700; color: #28321f; margin-top: 4px; }
+  .cta-band .right { text-align: right; display: flex; gap: 26px; }
+  .cta-band .right .phone { font-size: 16px; font-weight: 700; color: #28321f; }
+  .cta-band .right .web { font-size: 14px; font-weight: 700; color: #28321f; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+
+<div class="page" data-document-role="page" data-label="Capabilities Statement - Page 1">
+
+  <div class="header">
+    <div class="logo-wrap">
+      <div class="logo">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M50 8 L92 42 H78 V90 H22 V42 H8 Z" fill="none" stroke="#1f1f1f" stroke-width="6" stroke-linejoin="round"/>
+          <rect x="34" y="30" width="32" height="22" fill="#1f1f1f"/>
+        </svg>
+        <div class="wm">
+          <div class="l1">CORPORATE</div>
+          <div class="l2">QUARTERS USA</div>
+        </div>
+      </div>
+      <div class="since">Nationwide government-approved corporate housing since 1998</div>
+    </div>
+    <div class="header-right">
+      <div class="dba">Chapel Hill Inc. dba Corporate Quarters USA</div>
+      <h1>Capabilities Statement</h1>
+      <div class="web">WWW.STAYCQUSA.COM</div>
+    </div>
+  </div>
+
+  <div class="data-band">
+    <div class="cell"><div class="lbl">UEI</div><div class="val">UYXNKA1BJC64</div></div>
+    <div class="cell"><div class="lbl">CAGE</div><div class="val">11Y83</div></div>
+    <div class="cell"><div class="lbl">GSA Contract #</div><div class="val">47QMCB25D000T</div></div>
+    <div class="cell"><div class="lbl">DUNS</div><div class="val">94-013-5028</div></div>
+    <div class="cell"><div class="lbl">SAM</div><div class="val">Active</div></div>
+  </div>
+
+  <div class="body">
+    <div class="col-main">
+      <h2 class="section-title">Company Overview</h2>
+      <hr class="rule">
+      <p>Corporate Quarters USA (Chapel Hill Inc.) delivers nationwide, on-demand, fully furnished housing for government agencies, contractors, and disaster-response teams. Specializing in rapid deployment &mdash; <b>24 to 72 hours</b> &mdash; under the Robert T. Stafford Disaster Relief and Emergency Assistance Act, CQUSA provides GSA and FEMA per-diem-compliant, ADA-accessible, pet-friendly accommodations across all U.S. states and territories.</p>
+      <p>With more than 25 years of proven experience, CQUSA supports federal agencies, prime contractors, subcontractors, and long-term lodging clients with turnkey, move-in-ready housing &mdash; transparent pricing, efficient procurement, and a single point of contact from activation to checkout.</p>
+
+      <div class="block">
+        <h2 class="section-title">Core Competencies</h2>
+        <hr class="rule">
+        <div class="comp-row"><div class="term">Emergency Housing Deployment</div><div class="desc">Rapidly mobilized, fully furnished units for displaced personnel, response teams, and government contractors</div></div>
+        <div class="comp-row"><div class="term">GSA / FEMA Per Diem Compliance</div><div class="desc">Fully compliant with federal per diem guidelines</div></div>
+        <div class="comp-row"><div class="term">Luxury-Level Housing</div><div class="desc">Elevated standards without exceeding government budgets</div></div>
+        <div class="comp-row"><div class="term">ADA-Compliant Units</div><div class="desc">Accessible housing available in multiple regions</div></div>
+        <div class="comp-row"><div class="term">24-Hour Notice to Vacate</div><div class="desc">Meets FEMA and federal operational standards</div></div>
+        <div class="comp-row"><div class="term">Nationwide &amp; Territorial Reach</div><div class="desc">Operating in all major cities and rural communities</div></div>
+      </div>
+
+      <div class="photos">
+        <div class="ph">PHOTO</div>
+        <div class="ph">PHOTO</div>
+        <div class="ph">PHOTO</div>
+      </div>
+    </div>
+
+    <div class="col-side">
+      <div class="card poc">
+        <h3 class="section-title">Point of Contact</h3>
+        <div class="name">Nicole Casel</div>
+        <div class="email">ncasel@staycqusa.com</div>
+        <div class="kv"><span class="k">Office</span><span class="v">866-633-6169</span></div>
+        <div class="kv"><span class="k">Cell</span><span class="v">407-338-5898</span></div>
+        <div class="kv"><span class="k">Web</span><span class="v">STAYCQUSA.COM</span></div>
+      </div>
+
+      <div class="card cert">
+        <h3 class="section-title">Certifications &amp; Status</h3>
+        <ul>
+          <li>SBA-Certified Woman-Owned Small Business (WOSB)</li>
+          <li>GSA Certified &mdash; Multiple Award Schedule</li>
+          <li>SAM.gov Registration Active</li>
+        </ul>
+      </div>
+
+      <div class="card area">
+        <h3 class="section-title">Service Area</h3>
+        <p>All 50 U.S. states and territories, including Puerto Rico &mdash; major metros and rural communities</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pg-footer">
+    <span>Corporate Quarters USA &mdash; Capabilities Statement</span>
+    <span>Page 1 of 2</span>
+  </div>
+</div>
+
+<div class="page" data-document-role="page" data-label="Capabilities Statement - Page 2">
+
+  <h2 class="section-title">Differentiators</h2>
+  <hr class="rule">
+  <div class="diff-grid">
+    <div class="diff-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#3d4d30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span class="txt">GSA Certified</span></div>
+    <div class="diff-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#3d4d30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span class="txt">Woman-owned, SBA-certified business</span></div>
+    <div class="diff-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#3d4d30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span class="txt">25+ years of corporate housing &amp; disaster-response leadership</span></div>
+    <div class="diff-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#3d4d30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span class="txt">Turnkey housing with government-approved pricing</span></div>
+    <div class="diff-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#3d4d30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span class="txt">Single point of contact for all contracts</span></div>
+    <div class="diff-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#3d4d30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span class="txt">24-hour notice to vacate compliant</span></div>
+    <div class="diff-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#3d4d30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span><span class="txt">Rapid 24&ndash;72 hour activation window</span></div>
+  </div>
+
+  <div class="photos" style="margin-top:24px;">
+    <div class="ph" style="height:150px;">PHOTO</div>
+    <div class="ph" style="height:150px;">PHOTO</div>
+    <div class="ph" style="height:150px;">PHOTO</div>
+  </div>
+
+  <div class="block">
+    <h2 class="section-title">Past Performance</h2>
+    <hr class="rule">
+    <ul class="perf-list">
+      <li><b>2025:</b> Maintained active housing operations across 21 U.S. states, supporting federal agencies, insurance companies, and disaster-relief contractors</li>
+      <li>Deployed <b>1,000+ fully furnished units</b> for hurricane and wildfire response efforts across the USA and Puerto Rico</li>
+      <li>Ongoing contracts supporting <b>FEMA, FEMA contractors, USDA, HHS,</b> and major insurance carriers</li>
+      <li>Proven ability to rapidly scale housing operations during emergency declarations</li>
+      <li>A trusted, cost-effective alternative to hotels and other overnight accommodations</li>
+    </ul>
+  </div>
+
+  <div class="tagline">Speed. Scale. Savings. Compliance. Mission. Morale.</div>
+
+  <div class="block" style="margin-top:0;">
+    <h2 class="section-title">Primary NAICS Codes</h2>
+    <hr class="rule">
+    <div class="naics-grid">
+      <div class="naics-row"><div class="code">531110</div><div class="desc">Lessors of Residential Buildings and Dwellings <b>(Primary)</b></div></div>
+      <div class="naics-row"><div class="code">721110</div><div class="desc">Hotels (except Casino Hotels) and Motels</div></div>
+      <div class="naics-row"><div class="code">531190</div><div class="desc">Lessors of Other Real Estate Property</div></div>
+      <div class="naics-row"><div class="code">721199</div><div class="desc">All Other Traveler Accommodation</div></div>
+      <div class="naics-row" style="border-bottom:none;"><div class="code">531390</div><div class="desc">Other Activities Related to Real Estate</div></div>
+      <div class="naics-row" style="border-bottom:none;"><div class="code">721310</div><div class="desc">Rooming and Boarding Houses, Dormitories, and Workers' Camps</div></div>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <div class="left">
+      <div class="k">Ready to Activate Housing?</div>
+      <div class="v">Nicole Casel &mdash; ncasel@staycqusa.com</div>
+    </div>
+    <div class="right">
+      <span class="phone">866-633-6169</span>
+      <span class="web">WWW.STAYCQUSA.COM</span>
+    </div>
+  </div>
+
+  <div class="pg-footer">
+    <span>UEI UYXNKA1BJC64 &middot; CAGE 11Y83 &middot; SAM Active &middot; SBA-Certified WOSB</span>
+    <span>Page 2 of 2</span>
+  </div>
+</div>
+
+</body>
+</html>
